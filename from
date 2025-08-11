@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+    height: 700px;
+    width: 800px;
+    border: 2px solid black;
+    display: flex;
+}
+img{
+    height: 700px;
+    width: 500px;
+    opacity: 0.7;
+}
+.regform{
+    height: 700px;
+    width: 500px;
+    border: 2px solid rgb(216, 182, 28);
+    padding-left: 20px;
+    
+}
+h2{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 40px;
+    font-style: oblique;
+    text-shadow: 2px 2px 5px rgb(20, 3, 3);
+}
+#s,#u{
+    color: rgb(116, 57, 226);
+}
+#n{
+    color: rgb(22, 180, 154);
+}
+#p{
+    color: green;
+}
+.ff{
+    margin-top: 105px;
+}
+.lable{
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <img src="https://www.seobythesea.com/wp-content/importance-of-navigation.jpg">
+        <div class="regform">
+            <h2><span id="s">S</span><span id="i">i</span><span id="g">g</span><span id="n">n</span> <span id="u">U</span><span id="p">p</span></h2>
+            <form action="./login.html">
+        <label for="fullname">Full Name</label><br>
+        <input type="text" name="fullname" id="fullname"  placeholder="Name..."><br>
+        <lable for="email">Email Id</lable><br>
+        <input type="text" name="email id" id="email" placeholder="Email..."><br>
+        <label for="username">Username</label><br>
+         <input type="text" name="username" id="username" placeholder="username.."><br>
+         <label for="password">Password</label><br>
+         <input type="password" name="password" id="password" placeholder="**********"><br>
+         <label for="password">Repeat Password</label><br>
+         <input type="password" name="password" id="repassword" placeholder="*********"><br>
+         <input type="checkbox">
+         <label for="text">I agree to the <b>terms of user</b></label><br><br>
+         <button class="up">Sign Up</button>
+        <a href=" ">Sign in&rarr;</a>
+            </div>
+        </form>
+    </div>
+    
+</body>
+</html>
